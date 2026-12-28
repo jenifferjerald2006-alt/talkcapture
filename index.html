@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TalkCapture</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <header>
+        <h1>🎙️ TalkCapture</h1>
+        <p>Capture conversations. Preserve ideas.</p>
+    </header>
+
+    <section class="card">
+        <h2>Recording Studio</h2>
+
+        <label>
+            <input type="checkbox" id="consent">
+            All participants have agreed to be recorded.
+        </label>
+
+        <div class="controls">
+            <button id="startBtn" onclick="startRecording()">
+                ● Start Recording
+            </button>
+
+            <button id="stopBtn" onclick="stopRecording()" disabled>
+                ■ Stop Recording
+            </button>
+        </div>
+
+        <p id="status">Ready to record</p>
+
+        <label for="language">Speech language</label>
+        <select id="language">
+            <option value="en-IN">English (India)</option>
+            <option value="ml-IN">Malayalam</option>
+        </select>
+
+        <label for="speaker">Current speaker</label>
+        <select id="speaker">
+            <option>Speaker 1</option>
+            <option>Speaker 2</option>
+            <option>Speaker 3</option>
+            <option>Speaker 4</option>
+        </select>
+    </section>
+
+    <section class="card">
+        <h2>Conversation Transcript</h2>
+
+        <div id="transcript">
+            Your conversation will appear here...
+        </div>
+
+        <h3>Add manual notes</h3>
+
+        <textarea id="manualText"
+            placeholder="Enter conversation notes here..."></textarea>
+
+        <button onclick="addManualNote()">
+            Add Note
+        </button>
+    </section>
+
+    <section class="card">
+        <h2>Download Your Conversation</h2>
+
+        <button onclick="downloadTranscript()">
+            Download Transcript
+        </button>
+
+        <button onclick="downloadAudio()">
+            Download Audio
+        </button>
+    </section>
+
+    <footer>
+        <p>Built for Maker Faire Kochi | Hello Maker</p>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
