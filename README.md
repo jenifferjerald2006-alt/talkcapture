@@ -1,6 +1,7 @@
-maker faire kochi - Challenge week 1
-
 🎙️ TalkCapture – Capture the Conversation
+
+ Maker faire kochi - Challenge week 1
+ City:- Trivandrum
 
 💡 What's the idea?
 
@@ -38,8 +39,10 @@ To make discussions, meetups and brainstorming sessions easier to record, docume
 
 - Live Website: https://jenifferjerald2006-alt.github.io/talkcapture/
 
+
 PHOTOGRAPHS:-
  <img width="1280" height="702" alt="WhatsApp Image 2026-12-28 at 10 16 08 PM" src="https://github.com/user-attachments/assets/6291db9f-4649-414f-a578-794c8f83227b" />
+
 
 
 🎥 Project Demo video:-
